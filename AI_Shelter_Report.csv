@@ -1,0 +1,6 @@
+"ShelterID","ShelterName","Location","DisasterType","Capacity","CurrentOccupancy","FoodStock","WaterStock","MedicalKits","BedsAvailable","Distance","Status","Utilization","AI_Status","AvailableBeds","Overflow","Recommendation","AIScore","RiskLevel"
+"S001","Central School","Chennai","Flood",500,320,800,1000,120,180,5,"Available",64,"Available",180,0,NA,443.5,"Low Risk"
+"S002","Community Hall","Coimbatore","Flood",300,290,400,500,60,10,3,"Nearly Full",96.67,"Nearly Full",10,0,"Central School",189.7,"High Risk"
+"S003","Sports Complex","Madurai","Cyclone",700,710,900,1200,150,0,8,"Overcrowded",101.43,"Overcrowded",-10,10,"Central School",430.2,"High Risk"
+"S004","College Hostel","Trichy","Flood",450,220,600,700,90,230,6,"Available",48.89,"Available",230,0,NA,360.4,"Low Risk"
+"S005","Town Hall","Salem","Landslide",250,250,350,400,40,0,4,"Full",100,"Nearly Full",0,0,"Central School",153.6,"High Risk"
